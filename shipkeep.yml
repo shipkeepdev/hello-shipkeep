@@ -1,0 +1,15 @@
+# How Shipkeep builds and runs this application.
+# Every field: https://docs.shipkeep.dev/reference/shipkeep-yml/
+version: 1
+name: hello-shipkeep
+
+build:
+  type: railpack
+
+run:
+  port: 3000
+
+auto_domain: true
+
+env:
+  PORT: "3000"
