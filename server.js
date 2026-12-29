@@ -3,7 +3,6 @@ import { readFile } from 'node:fs/promises';
 
 const files = {
   '/': ['index.html', 'text/html; charset=utf-8'],
-  '/ship.webp': ['ship.webp', 'image/webp'],
   '/geist.woff2': ['geist.woff2', 'font/woff2'],
 };
 

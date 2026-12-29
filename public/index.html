@@ -3,20 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hello from my server</title>
+<title>Hello from my own server</title>
 <style>
 @font-face { font-family: Geist; font-weight: 100 900; src: url(/geist.woff2) }
-html { background: #000 }
-body { margin: 0; min-height: 100vh; background: #000 url(/ship.webp) 50% 100% / cover no-repeat; color: #f2f2f3; font-family: Geist, system-ui, sans-serif; text-align: center }
-main { padding: 11vh 6vw }
-h1 { margin: 0; font-size: clamp(40px, 7vw, 84px); font-weight: 500; line-height: 1.08; letter-spacing: -.03em; text-wrap: balance }
-p { margin: 18px 0 0; font-size: clamp(17px, 2.2vw, 24px); color: #c9c9ce }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 4vmin; box-sizing: border-box; padding: 6vw; background: #f6f6f3; color: #0b0b0c; font-family: Geist, system-ui, sans-serif; text-align: center }
+svg { width: 11vmin }
+h1 { margin: 0; font-size: clamp(44px, 9.4vw, 150px); font-weight: 500; line-height: 1; letter-spacing: -.045em; text-wrap: balance }
+p { margin: 0; font-size: clamp(16px, 1.9vw, 28px); color: #6d6d70 }
 </style>
 </head>
 <body>
-<main>
-<h1>Hello from my own server</h1>
-<p>Deployed with Shipkeep.</p>
-</main>
+<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="square" aria-hidden="true"><path d="M5 21 16 10l11 11"/><path d="M5 29 16 18l11 11" opacity=".35"/></svg>
+<h1>Hello from<br>my own server</h1>
+<p>Deployed with Shipkeep</p>
 </body>
 </html>
